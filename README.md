@@ -1,5 +1,8 @@
 # Neighborly Wiki Generator
 
+> [!WARNING]
+> This project is no longer maintained or supported. It serves as an archive of my PhD research. (April 7, 2026)
+
 This repository generates HTML wiki pages from [Neighborly](https://github.com/ShiJbey/neighborly) simulations.
 
 Currently, the pages are very simple and include the same data as one would see if they ran Neighborly's sample simulation using `python -i samples/sample.py` and called `inspect(...)` using GameObject IDs.
